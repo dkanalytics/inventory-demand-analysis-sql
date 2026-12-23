@@ -6,7 +6,7 @@ SQL analysis of inventory, orders, and stock shortfalls to find which products s
 
 ## About
 
-[Dataset name] is a [simulated / public] dataset for a [type of business, e.g. wholesale distributor] selling products across [categories/regions]. It contains customers, products, orders, and order line items, along with stock levels and reorder levels.
+[Dataset name] is a synthetic dataset generated with AI assistance (Claude). SQL analysis is my own. Dataset for a [type of business, e.g. wholesale distributor] selling products across [categories/regions]. It contains customers, products, orders, and order line items, along with stock levels and reorder levels.
 
 ## The Brief
 
